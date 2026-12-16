@@ -62,7 +62,7 @@ function makeVehicle(scene,x,z,kind,color) {
  return g;
 }
 function makePerson(scene,x,z,kind='civilian',seed=0) {
- const g=new THREE.Group();g.position.set(x,0,z);g.scale.set(.42,.9,.42);scene.add(g);
+ const g=new THREE.Group();g.position.set(x,0,z);g.scale.set(.42,.32,.42);scene.add(g);
  const civilian=kind==='civilian';
  const shirt=civilian?[mat('#5d6662'),mat('#806b55'),mat('#414f59'),mat('#8b8170'),mat('#a34e35')][seed%5]:M.uniform;
  const pants=civilian?mat(['#343b3b','#51483d','#303b45'][seed%3]):mat('#343d32');
