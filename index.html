@@ -15,7 +15,7 @@
     <header class="top-hud">
       <div class="brand"><span class="brand-mark">V</span><span>VOLATILE <small>FIELD OPERATIONS</small></span></div>
       <div class="mission-chip"><span class="live-dot"></span> OPERATION: FIRST CONTACT</div>
-      <button id="pause-button" class="icon-button" aria-label="Pause game">Ⅱ</button>
+      <div><button id="settings-button" class="icon-button" aria-label="Settings">⚙</button> <button id="pause-button" class="icon-button" aria-label="Pause game">Ⅱ</button></div>
     </header>
     <section class="objective"><span class="eyebrow">PRIMARY OBJECTIVE</span><strong id="objective-text">NEUTRALISE HOSTILES · REACH EXTRACTION</strong><span id="enemy-count">HOSTILES: 3</span></section>
     <section class="bottom-hud">
@@ -37,7 +37,8 @@
       <div class="panel-kicker" id="end-kicker">MISSION STATUS</div><h2 id="end-title">MISSION COMPLETE</h2><p id="end-copy">Extraction successful.</p>
       <button id="restart-button" class="primary-button">REDEPLOY <span>↻</span></button>
     </section>
-    <div id="pause-screen" class="pause-overlay hidden"><h2>PAUSED</h2><button id="resume-button" class="primary-button">RESUME</button></div>
+    <div id="pause-screen" class="pause-overlay hidden"><h2>PAUSED</h2><button id="resume-button" class="primary-button">RESUME</button><button id="settings-from-pause" class="touch-button">SETTINGS</button></div>
+    <section id="settings-screen" class="screen-panel settings-panel hidden"><div class="panel-kicker">CONTROL CONFIGURATION</div><h2>SETTINGS</h2><label for="sensitivity-slider">LOOK SENSITIVITY <strong id="sensitivity-value">1.0×</strong></label><input id="sensitivity-slider" type="range" min="0.3" max="2.5" step="0.1" value="1"><small>Lower values make camera movement slower; higher values make it faster.</small><button id="settings-close" class="primary-button">DONE</button></section>
     <div class="mobile-controls" id="mobile-controls">
       <div class="move-zone"><div id="move-pad" class="move-pad"><span></span></div><small>MOVE</small></div>
       <div class="action-controls"><button id="sprint-button" class="touch-button">SPRINT</button><button id="reload-button" class="touch-button">RELOAD</button><button id="weapon-button" class="touch-button">WEAPON</button><button id="fire-button" class="fire-button">FIRE</button></div>
