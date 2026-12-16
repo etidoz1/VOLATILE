@@ -78,7 +78,7 @@ export class Renderer {
   this.renderer.toneMapping=THREE.ACESFilmicToneMapping; this.renderer.toneMappingExposure=1.12;
   this.scene=new THREE.Scene(); this.scene.background=new THREE.Color('#a9b6b8'); this.scene.fog=new THREE.Fog('#a9b6b8',18,52);
   this.camera=new THREE.PerspectiveCamera(76,1,.06,90); this.scene.add(this.camera);
-  this.clock=new THREE.Clock(); this.people=[]; this.soldiers=[]; this.vehicles=[]; this.buildWorld(); this.resize();
+  this.clock=new THREE.Clock(); this.people=[]; this.soldiers=[]; this.hostileById=new Map(); this.vehicles=[]; this.buildWorld(); this.resize();
   this.weapon=this.buildWeapon(); this.camera.add(this.weapon); this.camera.position.set(0,1.66,0);
   this.scene.add(new THREE.HemisphereLight('#dce8ee','#555344',2.0));
   const sun=new THREE.DirectionalLight('#fff0d2',3.1); sun.position.set(-12,24,-8); sun.castShadow=true;
@@ -126,10 +126,10 @@ export class Renderer {
  resize(){const w=this.canvas.clientWidth||innerWidth,h=this.canvas.clientHeight||innerHeight;this.renderer.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();}
  render(game){
   const p=game.player;this.camera.position.set(p.x,1.66,p.y);
-  this.camera.rotation.order='YXZ';this.camera.rotation.y=-p.angle;
+  this.camera.rotation.order='YXZ';this.camera.rotation.y=Math.PI/2-p.angle;
   const t=game.time||0;this.weapon.position.y=-.3+(game.moving?Math.sin(t*10)*.012:0);
   this.weapon.visible=true;
-  this.soldiers.forEach((s,i)=>{});
+  for(const enemy of game.enemies||[]){ let soldier=this.hostileById.get(enemy.id); if(!soldier){ soldier=makePerson(this.scene,enemy.x,enemy.y,'hostile',enemy.id); this.hostileById.set(enemy.id,soldier); this.soldiers.push(soldier); } soldier.visible=!!enemy.alive; if(enemy.alive){ soldier.position.set(enemy.x,0,enemy.y); soldier.rotation.y=Math.atan2(p.x-enemy.x,p.y-enemy.y); } }
   this.people.forEach((p,i)=>{p.mesh.position.x=p.origin.x+Math.sin(t*.22+p.phase)*.32;p.mesh.position.z=p.origin.z+Math.cos(t*.18+p.phase)*.25;});
   this.renderer.render(this.scene,this.camera);
  }
