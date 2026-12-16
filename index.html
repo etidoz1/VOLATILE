@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="theme-color" content="#101713">
-  <meta name="description" content="VOLATILE — an original mobile-first military FPS prototype.">
+  <meta name="description" content="VOLATILE — immersive landscape military FPS prototype.">
   <title>VOLATILE | First Contact</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main id="game-shell" aria-label="VOLATILE game">
-    <canvas id="game-canvas" aria-label="First-person game view"></canvas>
+    <canvas id="game-canvas" aria-label="First-person 3D game view"></canvas>
     <div class="scanlines" aria-hidden="true"></div>
     <header class="top-hud">
       <div class="brand"><span class="brand-mark">V</span><span>VOLATILE <small>FIELD OPERATIONS</small></span></div>
@@ -25,13 +25,13 @@
     </section>
     <div id="message" class="message" role="status" aria-live="polite"></div>
     <section id="start-screen" class="screen-panel">
-      <div class="panel-kicker">VOLATILE DEVELOPMENT BUILD 0.1</div>
+      <div class="panel-kicker">VOLATILE DEVELOPMENT BUILD 0.2 · 3D CITY</div>
       <h1>FIRST<br><em>CONTACT</em></h1>
-      <p>An extraction team has gone dark near the abandoned outpost. Clear the hostile presence and reach the marked extraction zone.</p>
-      <div class="briefing"><span>01 / CLEAR THE AREA</span><span>02 / REACH EXTRACTION</span><span>THREAT LEVEL / ELEVATED</span></div>
+      <p>Deploy into a living urban combat zone. Navigate streets, buildings and civilian traffic, neutralise hostiles and reach extraction.</p>
+      <div class="briefing"><span>01 / CLEAR THE AREA</span><span>02 / REACH EXTRACTION</span><span>ENVIRONMENT / URBAN DISTRICT</span></div>
       <button id="start-button" class="primary-button">DEPLOY <span>→</span></button>
       <small class="desktop-hint">WASD MOVE · MOUSE LOOK · CLICK FIRE · R RELOAD</small>
-      <small class="mobile-hint">LEFT PAD MOVE · DRAG TO LOOK · FIRE TO ENGAGE</small>
+      <small class="mobile-hint">LEFT PAD MOVE · DRAG RIGHT SIDE TO LOOK · FIRE TO ENGAGE</small>
     </section>
     <section id="end-screen" class="screen-panel hidden">
       <div class="panel-kicker" id="end-kicker">MISSION STATUS</div><h2 id="end-title">MISSION COMPLETE</h2><p id="end-copy">Extraction successful.</p>
@@ -43,6 +43,7 @@
       <div class="action-controls"><button id="sprint-button" class="touch-button">SPRINT</button><button id="reload-button" class="touch-button">RELOAD</button><button id="fire-button" class="fire-button">FIRE</button></div>
     </div>
     <div id="toast" class="toast" aria-live="polite"></div>
+    <div class="rotate-prompt"><div class="rotate-icon">↻</div><strong>ROTATE YOUR PHONE</strong><span>VOLATILE is designed for landscape play.</span></div>
   </main>
   <script type="module" src="src/game.js"></script>
 </body>
