@@ -32,3 +32,5 @@
 .settings-panel label{display:flex;justify-content:space-between;margin:22px 0 10px;font:700 12px 'Barlow Condensed';letter-spacing:1.5px}.settings-panel label strong{color:var(--lime)}.settings-panel input{width:100%;accent-color:var(--lime);margin:8px 0 14px}.settings-panel small{display:block;color:#aeb9ad;font-size:10px;line-height:1.5;margin-bottom:18px}.settings-panel h2{margin-bottom:8px}
 
 .settings-panel{z-index:8}
+
+.audio-settings{margin:18px 0 14px;padding-top:12px;border-top:1px solid var(--line)}.audio-settings .panel-kicker{margin-bottom:10px}.audio-settings label{margin:10px 0 3px}.audio-settings input{margin:2px 0 8px}.audio-settings .touch-button{width:100%;margin:8px 0;background:#26352b;border-color:#82947d}.audio-settings small{margin:8px 0 0}
