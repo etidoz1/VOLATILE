@@ -22,7 +22,8 @@ export const EXTRACTION = { x: 13.3, y: 11.8, radius: 0.8 };
 export function isWall(x, y) {
   const row = MAP[Math.floor(y)];
   if (!row || x < 0 || x >= row.length) return true;
-  return row[Math.floor(x)] !== '0';
+  const tile = row[Math.floor(x)];
+  return tile !== '0' && tile !== '2' && tile !== '3';
 }
 export function canOccupy(x, y, radius = 0.18) {
   return !isWall(x - radius, y - radius) && !isWall(x + radius, y - radius) &&
