@@ -28,3 +28,5 @@
 @media(max-height:500px){.mobile-controls{bottom:48px}.move-pad{width:72px;height:72px}.move-pad span{width:29px;height:29px}.screen-panel{padding:13px}.screen-panel h1{font-size:40px}.screen-panel p{margin:6px 0}.briefing{margin:8px 0}.primary-button{padding:9px 13px}}
 
 .action-controls #weapon-button{grid-column:1;grid-row:2}.action-controls #reload-button{grid-column:1;grid-row:1}.action-controls #sprint-button{grid-column:1;grid-row:3}.action-controls .fire-button{grid-column:2;grid-row:1/4}
+
+.settings-panel label{display:flex;justify-content:space-between;margin:22px 0 10px;font:700 12px 'Barlow Condensed';letter-spacing:1.5px}.settings-panel label strong{color:var(--lime)}.settings-panel input{width:100%;accent-color:var(--lime);margin:8px 0 14px}.settings-panel small{display:block;color:#aeb9ad;font-size:10px;line-height:1.5;margin-bottom:18px}.settings-panel h2{margin-bottom:8px}
