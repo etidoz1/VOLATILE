@@ -21,3 +21,9 @@ test('collision rejects walls and accepts open floor', () => {
 test('distance returns Euclidean distance', () => {
   assert.equal(distance({x:0,y:0},{x:3,y:4}), 5);
 });
+
+test('expanded urban district has multiple streets and all traffic lanes remain open', () => {
+  assert.equal(MAP.length, 18);
+  assert.equal(MAP[0].length, 20);
+  for (const z of [1, 7, 11, 15]) assert.ok(MAP[z].slice(1, -1).split('').every(tile => tile === '0'));
+});

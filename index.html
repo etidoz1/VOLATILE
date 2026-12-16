@@ -21,7 +21,7 @@
     <section class="bottom-hud">
       <div class="vitals"><div class="hud-label">VITALS</div><div class="health-row"><span id="health-value">100</span><div class="bar"><i id="health-bar"></i></div></div><div class="hud-sub">ARMOUR · STANDARD ISSUE</div></div>
       <div class="crosshair" aria-hidden="true"><i></i><b></b></div>
-      <div class="ammo"><div class="hud-label">PRIMARY · RIFLE</div><div class="ammo-row"><strong id="ammo-value">12</strong><span>/ <i id="reserve-value">60</i></span></div><div class="hud-sub" id="weapon-status">READY</div></div>
+      <div class="ammo"><div id="weapon-name" class="hud-label">ASSAULT RIFLE</div><div class="ammo-row"><strong id="ammo-value">12</strong><span>/ <i id="reserve-value">60</i></span></div><div class="hud-sub" id="weapon-status">READY</div></div>
     </section>
     <div id="message" class="message" role="status" aria-live="polite"></div>
     <section id="start-screen" class="screen-panel">
@@ -30,7 +30,7 @@
       <p>Deploy into a living urban combat zone. Navigate streets, buildings and civilian traffic, neutralise hostiles and reach extraction.</p>
       <div class="briefing"><span>01 / CLEAR THE AREA</span><span>02 / REACH EXTRACTION</span><span>ENVIRONMENT / URBAN DISTRICT</span></div>
       <button id="start-button" class="primary-button">DEPLOY <span>→</span></button>
-      <small class="desktop-hint">WASD MOVE · MOUSE LOOK · CLICK FIRE · R RELOAD</small>
+      <small class="desktop-hint">WASD MOVE · MOUSE LOOK · CLICK FIRE · R RELOAD · 1/2/3 WEAPONS</small>
       <small class="mobile-hint">LEFT PAD MOVE · DRAG RIGHT SIDE TO LOOK · FIRE TO ENGAGE</small>
     </section>
     <section id="end-screen" class="screen-panel hidden">
@@ -40,7 +40,7 @@
     <div id="pause-screen" class="pause-overlay hidden"><h2>PAUSED</h2><button id="resume-button" class="primary-button">RESUME</button></div>
     <div class="mobile-controls" id="mobile-controls">
       <div class="move-zone"><div id="move-pad" class="move-pad"><span></span></div><small>MOVE</small></div>
-      <div class="action-controls"><button id="sprint-button" class="touch-button">SPRINT</button><button id="reload-button" class="touch-button">RELOAD</button><button id="fire-button" class="fire-button">FIRE</button></div>
+      <div class="action-controls"><button id="sprint-button" class="touch-button">SPRINT</button><button id="reload-button" class="touch-button">RELOAD</button><button id="weapon-button" class="touch-button">WEAPON</button><button id="fire-button" class="fire-button">FIRE</button></div>
     </div>
     <div id="toast" class="toast" aria-live="polite"></div>
     <div class="rotate-prompt"><div class="rotate-icon">↻</div><strong>ROTATE YOUR PHONE</strong><span>VOLATILE is designed for landscape play.</span></div>
